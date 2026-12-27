@@ -9,7 +9,8 @@ scripts := [ ;需要自启动的脚本列表：可写绝对路径，也可写相
     "PrtSc映射为Win+PrtSc.ahk",
     "ImageGlass 按1待收藏、按2待处理.ahk",
     "mpvnet 长按右方向键三倍速播放.ahk",
-    "微信输入法语音说完自动切回搜狗.ahk"
+    ;"微信输入法语音说完自动切回搜狗.ahk", ;旧版，已由下面的发布版（github.com/DarkKandaoMaster/wetype-voice-autoswitch）取代
+    "D:\Release\DarkKandaoMaster-Tools\wetype-voice-autoswitch\windows\wetype-voice-autoswitch.ahk"
 ]
 
 ResolvePath(name){ ;把列表元素解析成完整路径：第2个字符是冒号（带盘符）或以\\开头（网络路径）的视为绝对路径原样返回，否则当作相对路径拼到本脚本目录后面
